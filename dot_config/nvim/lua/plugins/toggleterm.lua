@@ -1,0 +1,21 @@
+-- return {
+--   "akinsho/toggleterm.nvim",
+--   cmd = { "ToggleTerm", "TermExec" },
+--   opts = {
+--     size = 10,
+--     open_mapping = [[<F7>]],
+--     direction = "float",
+--     float_opts = { border = "rounded" },
+--   },
+--   -- 快捷键映射
+--   keys = {
+--     { "<leader>cpy", '<cmd>TermExec cmd="python3 %"<cr>', desc = "Run Python", command = "python3" },
+--     { "<leader>cjs", '<cmd>TermExec cmd="node %"<cr>', desc = "Run Node.js" },
+--     { "<leader>cgcc", '<cmd>TermExec cmd="gcc % -o %< && ./%<"<cr>', desc = "Compile & Run C" },
+--     { "<leader>cgpp", '<cmd>TermExec cmd="g++ % -o %< && ./%<"<cr>', desc = "Compile & Run C++" },
+--     { "<leader>cth", "<cmd>ToggleTerm direction=horizontal<cr>", desc = "Terminal (horizontal)" },
+--     { "<leader>ctv", "<cmd>ToggleTerm direction=vertical<cr>", desc = "Terminal (vertical)" },
+--     { "<leader>ctf", "<cmd>ToggleTerm direction=float<cr>", desc = "Terminal (float)" },
+--   },
+-- }
+if true then return {} end
